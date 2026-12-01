@@ -3,6 +3,8 @@
 Remote front panel for the Elecraft K3 over its serial CAT port, plus an optional P3-style
 panadapter using an SDRplay RSP on the IF output.
 
+[Screencast_20261130_195745.webm](https://github.com/user-attachments/assets/a353b245-3e40-4e6c-9020-874ad3f06325)
+
 ![K3 Panel](docs/k3panel.png)
 
 ![Panadapter](docs/p3.png)
