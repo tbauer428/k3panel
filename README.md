@@ -12,6 +12,13 @@ panadapter using an SDRplay RSP on the IF output.
 Not affiliated with Elecraft. Elecraft, K3 and P3 are their trademarks. The panel is drawn in code;
 no Elecraft artwork is included.
 
+## Documentation
+
+- [User guide](docs/user-guide.md): connecting, the panel, the display, troubleshooting
+- [Panadapter](docs/panadapter.md): hardware, controls, menu
+- [Building and releasing](docs/building.md): running from source, the standalone executable, releases
+- [Development notes](docs/development.md): code layout and how it works
+
 ## Install
 
 Needs Python 3.11+. Tested on Linux with an original K3 and an RSP1B.
