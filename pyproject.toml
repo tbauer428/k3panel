@@ -1,6 +1,6 @@
 [project]
 name = "k3panel"
-version = "0.1.0"
+version = "0.1.1"
 description = "Desktop front panel and P3-style panadapter for the Elecraft K3 (CAT control over serial)"
 readme = "README.md"
 license = "MIT"
