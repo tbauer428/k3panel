@@ -320,9 +320,9 @@ class LcdRenderer:
         # second row: AGC, ATT, PRE (CWT is shown in the bargraph)
         row2 = [("AGC-F" if agc == 2 else "AGC-S", agc is not None, 279),
                 ("ATT", di.get("att", s.get("att")), 376), ("PRE", di.get("preamp", s.get("preamp")), 420)]
-        # NTCH (with MAN under it) sits left of the filter graphic; NB / NR stack right of XFIL
+        # NTCH (with MAN under it) sits left of the filter graphic; NB / NR stack left of XFIL
         stacked = [("NTCH", di.get("notch"), 20, 141), ("MAN", di.get("man_notch"), 20, 160),
-                   ("NB", di.get("nb", s.get("nb")), 466, 141), ("NR", di.get("nr"), 466, 160)]
+                   ("NB", di.get("nb", s.get("nb")), 279, 141), ("NR", di.get("nr"), 279, 160)]
         for name, on, x in row1:
             self._t(p, x, 96, 64, 18, name, 15, bool(on))
         self._t(p, 640, 96, 64, 18, "SPLT", 15, bool(s.get("split")))
