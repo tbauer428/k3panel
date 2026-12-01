@@ -1,0 +1,8 @@
+__pycache__/
+*.egg-info/
+.venv/
+build/
+dist/
+
+# reference photos and third-party artwork used during development (not ours to publish)
+ref/
